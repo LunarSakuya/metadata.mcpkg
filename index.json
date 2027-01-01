@@ -1,0 +1,47 @@
+{
+  "schema": 2,
+  "format": "sqlite-shards",
+  "generatedAt": "2027-01-01T23:59:05Z",
+  "latestRelease": "26.4.1",
+  "latestSnapshot": "26.4.1-rc-4",
+  "shards": [
+    {
+      "id": "catalog",
+      "path": "data/b67fa63ef7fd6e769216df77f708f345ed0efe68507787e0fe6b2cbe9823fad1/catalog.idx",
+      "sha256": "8d4456deaa3d5682eeb4f86deb3fd004f96dd38a5040cf0b26ae8ba789c74cdb",
+      "size": 33869824,
+      "userVersion": 1,
+      "urls": [
+        "data/b67fa63ef7fd6e769216df77f708f345ed0efe68507787e0fe6b2cbe9823fad1/catalog.idx"
+      ]
+    },
+    {
+      "id": "launch",
+      "path": "data/b67fa63ef7fd6e769216df77f708f345ed0efe68507787e0fe6b2cbe9823fad1/launch.idx",
+      "sha256": "d92e3158a5682ec5c395c7b4d9c94902c20150f9e233d9ca167dfb3beb60a2e4",
+      "size": 26390528,
+      "userVersion": 1,
+      "urls": [
+        "data/b67fa63ef7fd6e769216df77f708f345ed0efe68507787e0fe6b2cbe9823fad1/launch.idx"
+      ]
+    },
+    {
+      "id": "assets",
+      "path": "data/b67fa63ef7fd6e769216df77f708f345ed0efe68507787e0fe6b2cbe9823fad1/assets.idx",
+      "sha256": "16e8df630cc11e0fa8a2d14d9fd9ce7d91a51978e6b29c90c17986f375cdd69c",
+      "size": 10960896,
+      "userVersion": 1,
+      "urls": [
+        "data/b67fa63ef7fd6e769216df77f708f345ed0efe68507787e0fe6b2cbe9823fad1/assets.idx"
+      ]
+    }
+  ],
+  "counts": {
+    "versions": 936,
+    "clientPlans": 6552,
+    "serverPlans": 869,
+    "assetDocs": 58
+  },
+  "sourceManifestSha256": "32685f8d3a349e001ddf7cb1cb832be49e45be0c8720f8d2cf1f658fb1587f5a"
+}
+
